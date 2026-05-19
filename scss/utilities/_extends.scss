@@ -1,0 +1,12 @@
+
+// Extends - Bloques de código reutilizables tanto sus propiedades como sus valores.
+
+.flexBasico {
+    display: flex;
+    flex-direction: column;
+}
+
+.backgroundImagenes {
+    background-size: cover;
+    background-repeat: no-repeat;
+}

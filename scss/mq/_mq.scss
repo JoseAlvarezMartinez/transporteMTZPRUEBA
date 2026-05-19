@@ -1,0 +1,30 @@
+/* Tablet */
+@media (min-width: 500px) {
+    .indexHeader ul {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .indexHeader_contenedorInferior {
+        width: 30rem;
+        margin: 0 auto;
+    }
+
+    .probando {
+        background-color: red;
+    }
+}
+
+/* Desktop */
+@media (min-width: 800px) {
+    .indexHeader ul {
+        justify-content: end;
+    }
+
+    .indexHeader_contenedorInferior {
+        padding: 0 4rem;
+        width: 70%;
+    }
+
+
+}

@@ -1,0 +1,73 @@
+@use "../utilities/variables" as variables;
+@use "../utilities/mixins" as mixins;
+@use "../utilities/extends" as extends;
+.indexHeader {
+    background-image: url(../img/indexHeaderBackground.png);
+
+    @extend .backgroundImagenes;
+    height: 90vh;
+
+    position: relative;
+
+    ul {
+        @extend .flexBasico;
+        align-items: center;
+        gap: 1rem;
+        padding: 1rem;
+    }
+
+    h2 {
+        color: variables.$colorBlanco;
+        font-size: 2rem;
+    }
+
+    h1 {
+        color: variables.$colorBlanco;
+    }
+
+    p {
+        color: variables.$colorBlanco;
+    }
+}
+
+.indexHeaderNav {
+    position: fixed;
+    background-color: variables.$colorNegro;
+    width: 100%;
+
+    a {
+        color: variables.$colorBlanco;
+        text-decoration: none;
+    }
+}
+
+
+.indexHeader_contenedorInferior {
+    display: flex;
+    flex-direction: column;
+    @include mixins.displayFlex(center, end);
+
+    gap: 1rem;
+
+    height: 90vh;
+
+    padding: 0 1rem;
+
+    h1 {
+        font-size: 1rem;
+    }
+
+    p {
+        font-weight: 200;
+        font-style: italic;
+        color: variables.$colorBlanco;
+    }
+
+    button {
+        background-color: #0E2B4B;
+        color: variables.$colorBlanco;
+        border: none;
+        padding: 1rem;
+        border-radius: 0.3rem;
+    }
+}

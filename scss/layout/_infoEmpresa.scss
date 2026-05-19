@@ -1,0 +1,16 @@
+@use "../utilities/variables" as variables;
+@use "../utilities/mixins" as mixins;
+@use "../utilities/extends" as extends;
+
+.sectionInfoEmpresa {
+    background-image: url(../img/backgroundInfo.png);
+    @extend .backgroundImagenes;
+    height: 7rem;
+    width: 100%;
+
+    position: relative;
+}
+
+.infoSpan {
+    border-top: 3px solid #166ac5;
+}

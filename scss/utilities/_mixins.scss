@@ -1,0 +1,6 @@
+// Mixins - Bloque de código con mismas propiedades pero valores distintos
+
+@mixin displayFlex($justifyContent, $alignItems) {
+    justify-content: $justifyContent;
+    align-items: $alignItems;
+}

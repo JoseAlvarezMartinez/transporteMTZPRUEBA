@@ -1,0 +1,18 @@
+@use "../utilities/variables" as variables;
+@use "../utilities/mixins" as mixins;
+@use "../utilities/extends" as extends;
+.cardInfoExtra,
+.cardInfoSedes {
+    width: 20rem;
+    height: 15rem;
+
+    background-image: url(../img/nuestroEquipo.png);
+    background-position: right;
+    @extend .backgroundImagenes;
+
+    position: relative;
+}
+
+.cardInfoSedes {
+    background-image: url(../img/sedes.png);
+}
